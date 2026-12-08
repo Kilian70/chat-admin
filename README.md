@@ -1,4 +1,6 @@
-# Chat-Teilnehmerverwaltung 0.1.3 – Testversion
+# Chat-Teilnehmerverwaltung 0.1.4 – Testversion
+
+Version 0.1.4 zeigt getrennte Meldungen für eine fehlende Audit-Tabelle und einen fehlenden oder nicht unterstützten Messenger. Auf HumHub 1.19.5 mit Messenger 3.4.6 wurden die Modulaktivierung, die Entfernung eines Testteilnehmers, der Protokolleintrag und der Erhalt der Nachricht im Administratorkonto geprüft. Die Gegenprobe für Nachrichten und Anhänge aus Sicht des entfernten Kontos steht auf diesem Stand noch aus.
 
 Separates HumHub-Zusatzmodul für Messenger **3.3.13** und **3.3.15** (HumHub 1.18) sowie **3.4.5** und **3.4.6** (HumHub 1.19). Quellcode-Referenzen des offiziellen Repositorys https://github.com/humhub/mail:
 
