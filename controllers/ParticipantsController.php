@@ -35,8 +35,11 @@ class ParticipantsController extends Controller
         if (!Access::isAdmin()) {
             throw new ForbiddenHttpException();
         }
-        if (!Access::isCompatible() || !Access::auditReady()) {
-            throw new HttpException(503, 'Bitte Messenger 3.3.13, 3.4.5 oder 3.4.6 und die Chat-Admin-Datenbankmigration prüfen.');
+        if (!Access::isCompatible()) {
+            throw new HttpException(503, 'Messenger fehlt oder die installierte Version wird von Chat Admin nicht unterstützt.');
+        }
+        if (!Access::auditReady()) {
+            throw new HttpException(503, 'Die Protokolltabelle fehlt. Bitte die Chat-Admin-Datenbankmigration ausführen.');
         }
         return parent::beforeAction($action);
     }
