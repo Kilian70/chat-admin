@@ -1,11 +1,12 @@
-# Chat-Teilnehmerverwaltung 0.1.3 – Testversion
+# Chat-Teilnehmerverwaltung 0.1.5 – Testversion
 
-Separates HumHub-Zusatzmodul für Messenger **3.3.13** und **3.3.15** (HumHub 1.18) sowie **3.4.5** und **3.4.6** (HumHub 1.19). Quellcode-Referenzen des offiziellen Repositorys https://github.com/humhub/mail:
+Separates HumHub-Zusatzmodul für Messenger **3.3.13** und **3.3.15** (HumHub 1.18) sowie **3.4.5**, **3.4.6** und **3.4.8** (HumHub 1.19). Quellcode-Referenzen des offiziellen Repositorys https://github.com/humhub/mail:
 
 - 3.3.15: `b2b1ead3356d60d6b30805fbfc1ac74c72dfdb62`
 - 3.3.13: `74c5718405e9fa4a1212d1f8fc1bf47661834231`
 - 3.4.5: `33e02e8cf2c0552aa6926b93ca23991b83c24940`
 - 3.4.6: `f1f6af8e2fa19d40d21eace55091122269670552`
+- 3.4.8: `8d38a0f5968852f48c4c562615e95b34fef5f04a`
 
 Menü-Widget, Teilnehmerrelation, Löschereignisse und Nachrichten-Zugriffsprüfung wurden in diesen Versionsständen verglichen. Funktionale Ergebnisse zur stabilen Version 1.19.0 stehen unten; ein Quellvergleich allein ist kein Integrationstest.
 
@@ -45,6 +46,12 @@ Menü-Widget, Teilnehmerrelation, Löschereignisse und Nachrichten-Zugriffsprüf
 - Messenger deaktiviert oder andere Messenger-Version: Funktion blockiert.
 - HumHub 1.19: während Benutzer-Impersonation müssen Menü und direkter Zugriff gesperrt bleiben.
 - iPhone: Menü und Teilnehmerformular prüfen.
+
+## Funktionale Prüfung auf HumHub 1.19.6 / Messenger 3.4.8
+
+Am 18.12.2026 bestand der Firefox-Test `ChatAdminAttachmentCest` in der automatischen MAMP-Testkopie mit 27 Prüfungen. Ein Systemadministrator entfernte eine Testperson aus seinem eigenen Gruppenchat. Genau ein Protokolleintrag enthielt die IDs des Chats, des Administrators und der entfernten Person. Derselbe direkte Anhangslink lieferte für die Testperson vor der Entfernung HTTP 200 und danach HTTP 401 ohne Dateiinhalt. Ein verbleibendes Mitglied erhielt weiterhin HTTP 200 und den bytegleichen Inhalt.
+
+Die getestete Fassung war als 0.1.4 gekennzeichnet. Die Veröffentlichung als 0.1.5 übernimmt ihren Laufzeitcode und dokumentiert die Freigabe von Messenger 3.4.8.
 
 ## Funktionale Prüfung auf HumHub 1.19.0 / Messenger 3.4.6
 

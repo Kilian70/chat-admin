@@ -1,6 +1,11 @@
 Changelog
 =========
 
+0.1.5 (December 18, 2026) – Test release
+---------------------------------------
+- Fix: Allow Messenger 3.4.8 after the Firefox test on HumHub 1.19.6 verified participant removal, audit logging, and direct attachment access.
+- Fix: Show separate error messages for an unsupported or missing Messenger and a missing audit table.
+
 0.1.3 (October 14, 2026) – Test release
 --------------------------------------
 - Fix: Allow verified Messenger 3.3.15 on HumHub 1.18, including the legacy administrator check, restoring the participant-management menu. Retain all previous versions and security checks.

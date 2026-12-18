@@ -81,6 +81,8 @@ $cases = [
     [null, true, true, false, false, 503],
     ['3.4.5', false, true, false, false, 503],
     ['3.4.6', false, true, false, false, 503],
+    ['3.4.8', false, true, false, false, 503],
+    ['3.4.8', true, true, false, true, 403],
     ['3.3.13', false, true, false, false, 503],
     ['3.3.15', false, true, false, false, 503],
     ['3.3.16', true, true, false, false, 503],

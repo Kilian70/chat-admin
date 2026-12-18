@@ -39,7 +39,7 @@ function check(bool $actual, bool $expected, string $label): void {
 }
 Yii::$app = new AppDouble();
 Yii::$app->user = new CurrentUserDouble();
-foreach (['3.3.13', '3.3.15', '3.4.5', '3.4.6'] as $version) {
+foreach (['3.3.13', '3.3.15', '3.4.5', '3.4.6', '3.4.8'] as $version) {
     Yii::$app->mail = new MailDouble($version);
     check(Access::isCompatible(), true, 'supported version ' . $version);
     check(Access::isAdmin(), true, 'normal admin ' . $version);
