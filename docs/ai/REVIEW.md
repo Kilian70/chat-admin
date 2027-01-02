@@ -1,3 +1,29 @@
+# Review: aktive Prüfziele – 02.01.2027
+
+Status: am 02.01.2027 nach ausdrücklicher Nutzerfreigabe für Commit und Push auf GitHub übernommen. Kein Release oder Deployment. Die folgenden lokalen Prüfergebnisse stammen aus der Vorbereitung vor der Veröffentlichung.
+
+## Umfang und Quellen
+
+- Ausgangspunkt: [Kilian70/chat-admin / main / 12cbc5da41e9cd342934c1d77b32e796e50b224e](https://github.com/Kilian70/chat-admin/tree/12cbc5da41e9cd342934c1d77b32e796e50b224e).
+- Vorab-Nachweis im Chat: Projektanweisungen, vorhandene Zielkonfiguration und betroffene Workflows gelesen; aktive 1.18-Ziele entfernen, 1.19.6 ergänzen, bestehende Daten und Zeitpläne erhalten.
+- Gelesen am 02.01.2027: AGENTS.md, CLAUDE.md, docs/ai/REGELN.md, PROJEKT.md und AKTUALISIERUNG.md am obigen Modulstand. Zentrale Versionsvorgabe mit humhub-ai-dev `65f7727d268878e1878d344604fcb6952a25b448` abgeglichen; keine vollständige Regelsynchronisierung beauftragt.
+- [HumHub v1.19.6](https://github.com/humhub/humhub/tree/52e49dbab8b0bffd2c32f33b68967f446381e1ee): Tag auf `52e49dbab8b0bffd2c32f33b68967f446381e1ee` verifiziert; Kern-CLAUDE.md, module-development.md, Migration Guide 1.19 und composer.json gelesen. PHP-Anforderung >=8.2; keine neue Laufzeit-API eingeführt. Offizielles Calendar-Beispiel: module.json von `9d2a8b5da62e34a4ca2495edc6b1f6eb40e4a904`, Mindestversion 1.19.
+
+## Vorbereitung
+
+- `.humhub-ai.json`: vorher 1.18.9, 1.19.6; nachher 1.19.6. Vorhandene 1.19-Ziele und Herkunft des Regelpakets bleiben erhalten.
+- `.github/workflows/runtime-tests.yml`: 1 1.18-Kombinationen entfernt; 1 1.19.6-Kombinationen am festgelegten Kern-Commit ergänzt. Bestehende nicht betroffene Matrixeinträge und Testschritte erhalten.
+- Projekthinweise zum aktiven Umfang klargestellt. Historische Belege, Modulmetadaten und Laufzeitdateien bleiben erhalten.
+- DP-01 bis DP-11 und DP-13: kein geänderter Datenfluss, keine geänderten Rechte, Speicherfristen oder Dienste; fachliche Modulprüfungen damit nicht abgeschlossen. DP-12: keine Produktionsdaten, Testkonten oder Zugangsdaten verwendet.
+
+## Prüfstand
+
+Lokale statische Prüfung bestanden: JSON-Ziele und unveränderte übrige Konfiguration; YAML-Struktur und ausschliesslich beauftragte Matrixänderungen; unveränderte Ereignisse, Branchfilter und Zeitpläne in den geänderten Workflows; Quell-Dateien gegen GitHub-Blob-Hashes verifiziert; Patch auf einer frischen Dateikopie erfolgreich angewendet und bytegleich mit der Vorbereitung verglichen. Diese Prüfungen bestätigen die Konfigurationsänderung, keine Laufzeitkompatibilität. Keine manuellen GitHub-Actions-Läufe ausgelöst. Durch die Veröffentlichung automatisch ausgelöste Prüfungen sind gesondert auszuwerten. Neue PHP-/HumHub-Funktionstests, Installation, Migrationen, Browser- und Rollenprüfungen in diesem Auftrag nicht ausgeführt. Frühere grüne Läufe sind keine Prüfung dieser vorbereiteten Konfiguration.
+
+Nach Veröffentlichung die vorhandenen Prüfungen mit ihren unveränderten Zeitplänen auswerten. Ein grüner API- oder Syntaxcheck bestätigt keine vollständige Kompatibilität.
+
+---
+
 # Review zur aktuellen Änderung
 
 Status: noch nicht geprüft. Für jede Änderung neu ausfüllen.

@@ -15,15 +15,16 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - humhub: '1.18.5'
-            ref: 'v1.18.5'
-            php: '8.2'
           - humhub: '1.19.0-beta.3'
             ref: 'v1.19.0-beta.3'
             php: '8.3'
           - humhub: '1.19.0'
             ref: 'v1.19.0'
             php: '8.3'
+          - humhub: '1.19.6'
+            ref: '52e49dbab8b0bffd2c32f33b68967f446381e1ee'
+            php: '8.3'
+
     steps:
       - name: Check out module
         uses: actions/checkout@v5

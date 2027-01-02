@@ -15,7 +15,7 @@ und die Zugriffslücke melden; davon abhängige Änderungen erst nach Bereitstel
 der Quellen fortsetzen, keine Regeln, APIs oder Testergebnisse erfinden.
 
 HumHub 1.19 ist Standard für neue Module. Dieses bestehende Modul behält seine
-Mindestversion 1.18.1 und bisherigen Prüfstände. Ein Beta-Test ist kein Nachweis
+Mindestversion 1.18.1 als Metadatum; aktive Prüfziele gelten ab HumHub 1.19. Ein Beta-Test ist kein Nachweis
 für die stabile 1.19-Version. Messenger-Versionen nur nach gesonderter Prüfung erweitern.
 
 Projektregeln und bestehende Dateien vor Änderungen vergleichen; nichts blind ersetzen.
@@ -26,7 +26,7 @@ für die jeweilige Aktion; eine lokale Branch-Vorbereitung ist keine Veröffentl
 
 ## Modulspezifischer Versionsumfang
 
-Die Modulmetadaten deklarieren HumHub ab 1.18.1. Die vorhandenen konfigurierten Prüfziele und projektspezifischen Testanforderungen gelten weiter. Der zentrale Regelstand legt den Schwerpunkt der aktiven Pflege auf HumHub 1.19. Eine Änderung des zugesagten Supports, der Mindestversion oder der Runtime-Matrix wird gesondert mit dem Nutzer abgestimmt. Die aktuelle Installation und der Erfolg von Funktionstests sind jeweils zu ermitteln.
+Die Modulmetadaten deklarieren weiterhin HumHub ab 1.18.1. Auf Nutzerauftrag erfolgen aktive Pflege und regelmässige Prüfungen ausschliesslich ab HumHub 1.19; konkreter Referenzstand ist 1.19.6. Aktive Prüfziele stehen in `.humhub-ai.json` und den zugehörigen Workflows. Frühere 1.18-Testbelege bleiben historische Nachweise, begründen aber keine weitere Pflege oder Prüfung. Mindestversion, vorhandene Installationen und Daten bleiben unverändert. Konfigurierte Prüfziele sind kein Nachweis bestandener Funktionstests.
 
 <!-- humhub-ai:begin -->
 Vor jeder Codeänderung: docs/ai/AKTUALISIERUNG.md lesen.
